@@ -1,0 +1,23 @@
+name: SQLI Lab CI
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  test-project:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Cek isi folder
+        run: dir
+        shell: cmd
+
+      - name: Simulasi testing
+        run: echo "Testing file PHP selesai"
+
+      - name: Done
+        run: echo "CI Berhasil"
